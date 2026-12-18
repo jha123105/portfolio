@@ -3,63 +3,91 @@
     "title": "WangJeeTimeSystem",
     "icon": "fa-solid fa-calendar-check",
     "description": "A web-based attendance and schedule management system built to streamline attendance monitoring and administrative efficiency.",
-    "tags": ["Laravel", "PHP", "MySQL"],
+    "tags": [
+      "Laravel",
+      "PHP",
+      "MySQL"
+    ],
     "url": "https://github.com/jha123105/WangJeeTimeSystem"
   },
   {
     "title": "EVOTE",
     "icon": "fa-solid fa-check-to-slot",
     "description": "An electronic voting system built with Python.",
-    "tags": ["Python"],
+    "tags": [
+      "Python"
+    ],
     "url": "https://github.com/jha123105/EVOTE"
   },
   {
     "title": "RadioShopCCE105",
     "icon": "fa-solid fa-tower-broadcast",
     "description": "A radio equipment shop application combining web development with radio communication interests.",
-    "tags": ["Java", "E-Commerce"],
+    "tags": [
+      "Java",
+      "E-Commerce"
+    ],
     "url": "https://github.com/jha123105/RadioShopCCE105"
   },
   {
     "title": "safetypro-inventory",
     "icon": "fa-solid fa-boxes-stacked",
     "description": "An inventory management system designed for tracking safety equipment and supplies.",
-    "tags": ["Inventory", "Web App"],
+    "tags": [
+      "Inventory",
+      "Web App"
+    ],
     "url": "https://github.com/jha123105/safetypro-inventory"
   },
   {
     "title": "wifi_security_auditor",
     "icon": "fa-solid fa-wifi",
     "description": "A wireless security auditing tool built for testing and analyzing Wi-Fi networks in authorized lab environments.",
-    "tags": ["Cybersecurity", "Networking"],
+    "tags": [
+      "Cybersecurity",
+      "Networking"
+    ],
     "url": "https://github.com/jha123105/wifi_security_auditor"
   },
   {
     "title": "netdevice",
     "icon": "fa-solid fa-network-wired",
     "description": "A networking utility focused on managing and inspecting network devices.",
-    "tags": ["Networking", "Linux"],
+    "tags": [
+      "Networking",
+      "Linux"
+    ],
     "url": "https://github.com/jha123105/netdevice"
   },
   {
-    "title": "lnx-bsc-ntg",
+    "title": "lnx-bsc-ntg1",
     "icon": "fa-brands fa-linux",
-    "description": "A Linux-based networking and system administration utility project.",
-    "tags": ["Linux", "Networking"],
-    "url": "https://jha123105.github.io/lnx-bsc-ntg/"
+    "description": "A Linux basic networking guide covering essential commands, configuration, and troubleshooting.",
+    "tags": [
+      "Linux",
+      "Networking"
+    ],
+    "url": "https://github.com/jha123105/lnx-bsc-ntg1"
   },
   {
     "title": "laravel-guide",
     "icon": "fa-brands fa-laravel",
     "description": "A personal reference and documentation guide for building applications with the Laravel framework.",
-    "tags": ["Laravel", "PHP", "Documentation"],
+    "tags": [
+      "Laravel",
+      "PHP",
+      "Documentation"
+    ],
     "url": "https://github.com/jha123105/laravel-guide"
   },
   {
     "title": "variloop-calculator",
     "icon": "fa-solid fa-calculator",
     "description": "A calculator utility project demonstrating logic and loop handling.",
-    "tags": ["JavaScript", "Utility"],
+    "tags": [
+      "JavaScript",
+      "Utility"
+    ],
     "url": "https://github.com/jha123105/variloop-calculator"
   }
 ]
