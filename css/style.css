@@ -1022,3 +1022,20 @@ header nav a.active::after,
     padding-right: 1.1rem;
   }
 }
+
+/* Fix: Remove double horizontal padding pushing Contact slightly right */
+#contact .container {
+  max-width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Also ensure section itself matches the exact padding of other sections */
+#contact {
+  padding-left: 0;
+  padding-right: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
