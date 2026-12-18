@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Josh Hakkem B. Allawan - Resume</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #1e293b;
+      background: #f1f5f9;
+      line-height: 1.5;
+      padding: 2rem 1rem;
+    }
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 2.5rem 3rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    h1 {
+      font-size: 1.9rem;
+      letter-spacing: 0.02em;
+      color: #0f172a;
+    }
+    .role {
+      font-size: 1rem;
+      color: #0284c7;
+      font-weight: 600;
+      margin-top: 0.15rem;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.2rem;
+      font-size: 0.85rem;
+      color: #475569;
+      margin-top: 0.6rem;
+    }
+    .contact a { color: #475569; text-decoration: none; }
+    .contact a:hover { color: #0284c7; }
+    section { margin-bottom: 1.2rem; }
+    h2 {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 0.25rem;
+      margin-bottom: 0.6rem;
+    }
+    p, li { font-size: 0.88rem; color: #334155; }
+    ul { padding-left: 1.2rem; margin-top: 0.25rem; }
+    li { margin-bottom: 0.25rem; }
+    .item { margin-bottom: 0.7rem; }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #0f172a;
+    }
+    .item-sub {
+      font-size: 0.84rem;
+      color: #64748b;
+      font-style: italic;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.4rem 1.5rem;
+      font-size: 0.86rem;
+    }
+    .skills-grid strong { color: #0f172a; }
+    .print-bar {
+      max-width: 800px;
+      margin: 0 auto 1rem;
+      text-align: right;
+    }
+    .print-btn {
+      background: #0284c7;
+      color: #fff;
+      border: none;
+      padding: 0.55rem 1.1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; padding: 0.5in 0.55in; }
+      .print-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <button class="print-btn" onclick="window.print()">Save as PDF</button>
+  </div>
+
+  <div class="page">
+    <header>
+      <h1>JOSH HAKKEM B. ALLAWAN</h1>
+      <div class="role">Third-Year BSIT Student &bull; Web Developer &bull; IT Enthusiast</div>
+      <div class="contact">
+        <span>Astorga, Sta. Cruz, Davao del Sur</span>
+        <span>&bull;</span>
+        <a href="mailto:joshhakkemallawan1@gmail.com">joshhakkemallawan1@gmail.com</a>
+        <span>&bull;</span>
+        <span>09946937855</span>
+        <span>&bull;</span>
+        <a href="https://github.com/jha123105" target="_blank">github.com/jha123105</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Career Objective</h2>
+      <p>
+        Third-year BSIT student seeking an IT or web development opportunity where I can apply my skills in
+        frontend/backend development, databases, Linux systems, networking, and computer systems servicing
+        to build practical solutions and continue growing as a tech professional.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div><strong>Frontend:</strong> HTML5, CSS3, JavaScript, Responsive Web Design</div>
+        <div><strong>Backend &amp; DB:</strong> PHP, Laravel, MySQL, Python</div>
+        <div><strong>CSS NC II:</strong> PC Assembly, Troubleshooting, OS Setup, LAN Cabling, Server Setup</div>
+        <div><strong>Tools &amp; OS:</strong> Git/GitHub, Linux/Ubuntu, Kali Linux, XAMPP, VS Code</div>
+        <div><strong>Cybersecurity:</strong> Nmap, Wireshark, Metasploit, Burp Suite, SQLmap, Nikto, Hydra, Aircrack-ng</div>
+        <div><strong>Other:</strong> Computer Networking, Radio Communication, Arduino &amp; ESP32</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li><strong>Basic Web Development (IT9)</strong> &mdash; CodeChum (Score: 1706/1750, Nov. 21, 2026)</li>
+        <li><strong>IT Specialist: HTML and CSS</strong> &mdash; Certiport / CertNexus / Pearson (ID: nsJK-DwVk, Sept. 28, 2026)</li>
+        <li><strong>IT Specialist: Databases</strong> &mdash; Certiport / CertNexus / Pearson (ID: w9HJ3-H94A | Score: 912/1000, July 16, 2026)</li>
+        <li><strong>National Certificate II in Computer Systems Servicing</strong> &mdash; TESDA (Cert No: 24112402015894, Issued May 23, 2024; Valid until May 22, 2029)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Key Projects</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>WangJeeTimeSystem &mdash; Attendance &amp; Schedule Management System</span>
+          <span>Laravel, PHP, MySQL</span>
+        </div>
+        <p>Web-based system designed to streamline attendance monitoring and administrative efficiency.</p>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>EVOTE &mdash; Electronic Voting System</span>
+          <span>Python</span>
+        </div>
+        <p>Electronic voting application developed to digitize and simplify the voting workflow.</p>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>wifi_security_auditor &amp; netdevice</span>
+          <span>Cybersecurity, Networking</span>
+        </div>
+        <p>Networking and wireless security auditing utilities built for authorized lab testing and device inspection.</p>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>safetypro-inventory &amp; RadioShopCCE105</span>
+          <span>Web Development</span>
+        </div>
+        <p>Inventory management system for safety equipment and a web-based radio equipment shop application.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience &amp; Involvement</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>DARCOM &mdash; Radio Operator</span>
+          <span>Volunteer / Involvement</span>
+        </div>
+        <p>Operated radio communication equipment and supported communication coordination.</p>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>AMECC &mdash; Volunteer</span>
+          <span>Astorga, Sta. Cruz, Davao del Sur</span>
+        </div>
+        <p>Participated in community volunteer activities and local support initiatives.</p>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>Design &amp; Style &mdash; Junior Graphic Designer</span>
+          <span>2016 &ndash; 2017</span>
+        </div>
+        <p>Managed website appearance, brand/logo design, and collaborated with development teams.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>Bachelor of Science in Information Technology (Third Year)</span>
+          <span>2023 &ndash; Present</span>
+        </div>
+        <div class="item-sub">University of Mindanao &mdash; College of Computing Education, Matina, Davao City</div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>TVL-ICT &ndash; Computer Systems Servicing (SHS)</span>
+          <span>2019</span>
+        </div>
+        <div class="item-sub">Federico Yap National High School, Astorga, Sta. Cruz, Davao del Sur</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>References</h2>
+      <p>Available upon request.</p>
+    </section>
+  </div>
+</body>
+</html>

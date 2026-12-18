@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Basic Web Development (IT9) — 1706/1750",
+    "issuer": "CodeChum",
+    "date": "Nov. 21, 2026",
+    "image": "assets/images/certs/codechum-web-dev.jpg",
+    "url": "https://umindanao.codechum.com/certificates/34118"
+  },
+  {
+    "title": "Information Technology Specialist — HTML and CSS",
+    "issuer": "Certiport / CertNexus / Pearson (ID: nsJK-DwVk)",
+    "date": "September 28, 2026",
+    "image": "assets/images/certs/certiport-html-css.jpg",
+    "url": "https://verify.certiport.com"
+  },
+  {
+    "title": "Information Technology Specialist — Databases",
+    "issuer": "Certiport / CertNexus / Pearson (ID: w9HJ3-H94A | Score: 912/1000)",
+    "date": "July 16, 2026",
+    "image": "assets/images/certs/certiport-databases.jpg",
+    "url": "https://verify.certiport.com"
+  },
+  {
+    "title": "National Certificate II — Computer Systems Servicing",
+    "issuer": "TESDA (Cert No: 24112402015894)",
+    "date": "Issued: May 23, 2024 • Valid until: May 22, 2029",
+    "image": "assets/images/certs/css-nc-ii.jpg",
+    "url": "#"
+  }
+]

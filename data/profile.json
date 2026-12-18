@@ -1,0 +1,272 @@
+{
+  "name": "Josh Hakkem B. Allawan",
+  "role": "Third-Year BSIT Student | Web Developer | IT Enthusiast",
+  "avatar": "assets/images/profile/avatar.jpg",
+  "bio": "Hi! I'm Josh Hakkem B. Allawan, a third-year Bachelor of Science in Information Technology (BSIT) student at the University of Mindanao, College of Computing Education. I'm passionate about web development, software engineering, Linux systems, networking, and building practical solutions that provide a better user experience.",
+  "education": {
+    "school": "University of Mindanao",
+    "college": "College of Computing Education",
+    "degree": "Bachelor of Science in Information Technology (BSIT)",
+    "year": "Third Year"
+  },
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "icon": "fa-solid fa-laptop-code",
+      "items": [
+        {
+          "name": "HTML5",
+          "icon": "devicon-html5-plain colored"
+        },
+        {
+          "name": "CSS3",
+          "icon": "devicon-css3-plain colored"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "devicon-javascript-plain colored"
+        },
+        {
+          "name": "Responsive Web Design",
+          "icon": "fa-solid fa-mobile-screen-button"
+        }
+      ]
+    },
+    {
+      "category": "Backend Development",
+      "icon": "fa-solid fa-server",
+      "items": [
+        {
+          "name": "PHP",
+          "icon": "devicon-php-plain colored"
+        },
+        {
+          "name": "Laravel",
+          "icon": "devicon-laravel-original colored"
+        },
+        {
+          "name": "MySQL",
+          "icon": "devicon-mysql-original colored"
+        }
+      ]
+    },
+    {
+      "category": "Computer Systems Servicing (CSS NC II)",
+      "icon": "fa-solid fa-computer",
+      "items": [
+        {
+          "name": "PC Assembly & Disassembly",
+          "icon": "fa-solid fa-screwdriver-wrench"
+        },
+        {
+          "name": "Hardware Troubleshooting & Repair",
+          "icon": "fa-solid fa-microchip"
+        },
+        {
+          "name": "OS Installation & Configuration",
+          "icon": "fa-brands fa-windows"
+        },
+        {
+          "name": "LAN Cabling & Crimping",
+          "icon": "fa-solid fa-ethernet"
+        },
+        {
+          "name": "Network Setup & Configuration",
+          "icon": "fa-solid fa-network-wired"
+        },
+        {
+          "name": "Server Setup & Maintenance",
+          "icon": "fa-solid fa-server"
+        },
+        {
+          "name": "Preventive Maintenance",
+          "icon": "fa-solid fa-toolbox"
+        },
+        {
+          "name": "BIOS / UEFI Configuration",
+          "icon": "fa-solid fa-sliders"
+        }
+      ]
+    },
+    {
+      "category": "Tools & Technologies",
+      "icon": "fa-solid fa-screwdriver-wrench",
+      "items": [
+        {
+          "name": "Git & GitHub",
+          "icon": "devicon-git-plain colored"
+        },
+        {
+          "name": "Linux / Ubuntu",
+          "icon": "devicon-ubuntu-plain colored"
+        },
+        {
+          "name": "XAMPP",
+          "icon": "fa-solid fa-database"
+        },
+        {
+          "name": "Visual Studio Code",
+          "icon": "devicon-vscode-plain colored"
+        }
+      ]
+    },
+    {
+      "category": "Cybersecurity & Networking",
+      "icon": "fa-solid fa-shield-halved",
+      "items": [
+        {
+          "name": "Kali Linux",
+          "icon": "fa-brands fa-linux"
+        },
+        {
+          "name": "Nmap",
+          "icon": "fa-solid fa-radar"
+        },
+        {
+          "name": "Wireshark",
+          "icon": "fa-solid fa-wave-square"
+        },
+        {
+          "name": "Netcat",
+          "icon": "fa-solid fa-terminal"
+        },
+        {
+          "name": "Metasploit Framework",
+          "icon": "fa-solid fa-bug"
+        },
+        {
+          "name": "Burp Suite",
+          "icon": "fa-solid fa-spider"
+        },
+        {
+          "name": "SQLmap",
+          "icon": "fa-solid fa-database"
+        },
+        {
+          "name": "Nikto",
+          "icon": "fa-solid fa-magnifying-glass"
+        },
+        {
+          "name": "John the Ripper",
+          "icon": "fa-solid fa-key"
+        },
+        {
+          "name": "Hashcat",
+          "icon": "fa-solid fa-hashtag"
+        },
+        {
+          "name": "Hydra",
+          "icon": "fa-solid fa-lock-open"
+        },
+        {
+          "name": "Aircrack-ng",
+          "icon": "fa-solid fa-wifi"
+        },
+        {
+          "name": "VirtualBox / VMware",
+          "icon": "fa-solid fa-cube"
+        }
+      ]
+    },
+    {
+      "category": "Other Technical Interests",
+      "icon": "fa-solid fa-microchip",
+      "items": [
+        {
+          "name": "Computer Networking",
+          "icon": "fa-solid fa-network-wired"
+        },
+        {
+          "name": "Radio Communication Technology",
+          "icon": "fa-solid fa-tower-broadcast"
+        },
+        {
+          "name": "Database Management",
+          "icon": "fa-solid fa-table"
+        },
+        {
+          "name": "Software Engineering",
+          "icon": "fa-solid fa-gears"
+        },
+        {
+          "name": "System Administration",
+          "icon": "fa-solid fa-terminal"
+        },
+        {
+          "name": "Arduino & ESP32",
+          "icon": "devicon-arduino-plain colored"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Radio Operator",
+      "organization": "DARCOM",
+      "icon": "fa-solid fa-walkie-talkie",
+      "description": "Experience and interest in radio communication technology."
+    },
+    {
+      "role": "Volunteer",
+      "organization": "AMECC",
+      "icon": "fa-solid fa-hand-holding-heart",
+      "description": "Participated in volunteer activities in Astorga, Sta. Cruz, Davao del Sur."
+    }
+  ],
+  "strengths": [
+    {
+      "name": "Adaptability",
+      "icon": "fa-solid fa-shuffle"
+    },
+    {
+      "name": "Problem-solving",
+      "icon": "fa-solid fa-lightbulb"
+    },
+    {
+      "name": "Continuous learning",
+      "icon": "fa-solid fa-book-open"
+    },
+    {
+      "name": "Technical curiosity",
+      "icon": "fa-solid fa-magnifying-glass"
+    },
+    {
+      "name": "Willingness to explore new technologies",
+      "icon": "fa-solid fa-rocket"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Web Development",
+      "icon": "fa-solid fa-globe"
+    },
+    {
+      "name": "Linux & Open-Source Software",
+      "icon": "fa-brands fa-linux"
+    },
+    {
+      "name": "Computer Networking",
+      "icon": "fa-solid fa-wifi"
+    },
+    {
+      "name": "Cybersecurity",
+      "icon": "fa-solid fa-shield-halved"
+    },
+    {
+      "name": "Radio Communication",
+      "icon": "fa-solid fa-tower-broadcast"
+    },
+    {
+      "name": "Hardware & Embedded Systems",
+      "icon": "fa-solid fa-microchip"
+    }
+  ],
+  "contact": [
+    {
+      "label": "GitHub (Yushie_Alya1)",
+      "icon": "fa-brands fa-github",
+      "url": "https://github.com/jha123105"
+    }
+  ],
+  "resume": "resume.html"
+}
