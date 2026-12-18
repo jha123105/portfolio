@@ -197,6 +197,15 @@
           "icon": "devicon-arduino-plain colored"
         }
       ]
+    },
+    {
+      "category": "Programming Languages",
+      "items": [
+        "Java",
+        "Python",
+        "C++",
+        "C#"
+      ]
     }
   ],
   "experience": [
