@@ -201,11 +201,24 @@
     {
       "category": "Programming Languages",
       "items": [
-        "Java",
-        "Python",
-        "C++",
-        "C#"
-      ]
+        {
+          "name": "Java",
+          "icon": "fa-brands fa-java"
+        },
+        {
+          "name": "Python",
+          "icon": "fa-brands fa-python"
+        },
+        {
+          "name": "C++",
+          "icon": "fa-solid fa-code"
+        },
+        {
+          "name": "C#",
+          "icon": "fa-solid fa-terminal"
+        }
+      ],
+      "icon": "fa-solid fa-code"
     }
   ],
   "experience": [
