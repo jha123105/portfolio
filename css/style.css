@@ -989,3 +989,36 @@ header nav a.active::after,
     height: 40px;
   }
 }
+
+/* Fix: Align Contact section left & right edges with the rest of the sections */
+#contact .container {
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  width: 100%;
+}
+
+/* Match the exact left edge of the cards above */
+#contact h2,
+#contact .contact-intro,
+#contact .contact-grid {
+  margin-left: 0;
+  margin-right: 0;
+  width: 100%;
+}
+
+/* Remove the vertical blue bar offset if it's pushing the text slightly */
+#contact h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+@media (max-width: 640px) {
+  #contact .container {
+    padding-left: 1.1rem;
+    padding-right: 1.1rem;
+  }
+}
