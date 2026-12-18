@@ -93,6 +93,14 @@
       font-weight: 600;
       cursor: pointer;
     }
+    @media (max-width: 640px) {
+      body { padding: 0.75rem 0.5rem; }
+      .page { padding: 1.25rem 1rem; }
+      h1 { font-size: 1.45rem; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .item-header { flex-direction: column; gap: 0.1rem; }
+      .contact { gap: 0.25rem 0.6rem; font-size: 0.8rem; }
+    }
     @media print {
       body { background: #fff; padding: 0; }
       .page { box-shadow: none; padding: 0.5in 0.55in; }
