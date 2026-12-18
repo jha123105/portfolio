@@ -169,3 +169,68 @@ async function initPortfolio() {
 }
 
 document.addEventListener('DOMContentLoaded', initPortfolio);
+
+/* Copy Email, Scroll-to-Top & Active Nav Highlight */
+document.addEventListener("DOMContentLoaded", () => {
+  // 1. Copy Email button
+  const copyBtn = document.getElementById("copy-email-btn");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      const email = "joshhakkemallawan1@gmail.com";
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch {
+        const temp = document.createElement("textarea");
+        temp.value = email;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand("copy");
+        document.body.removeChild(temp);
+      }
+      const label = copyBtn.querySelector("span");
+      const icon = copyBtn.querySelector("i");
+      copyBtn.classList.add("copied");
+      if (label) label.textContent = "Copied!";
+      if (icon) icon.className = "fa-solid fa-check";
+      setTimeout(() => {
+        copyBtn.classList.remove("copied");
+        if (label) label.textContent = "Copy";
+        if (icon) icon.className = "fa-regular fa-copy";
+      }, 2000);
+    });
+  }
+
+  // 2. Scroll-to-Top button
+  const scrollBtn = document.getElementById("scroll-top-btn");
+  if (scrollBtn) {
+    const toggleScrollBtn = () => {
+      scrollBtn.classList.toggle("visible", window.scrollY > 350);
+    };
+    window.addEventListener("scroll", toggleScrollBtn, { passive: true });
+    toggleScrollBtn();
+    scrollBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  // 3. Active Nav Highlight on scroll
+  const navLinks = document.querySelectorAll('header nav a[href^="#"], .nav-links a[href^="#"]');
+  const sections = [...navLinks]
+    .map((link) => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+  if (navLinks.length && sections.length) {
+    const updateActiveNav = () => {
+      const scrollPos = window.scrollY + 140;
+      let currentId = sections[0].id;
+      for (const sec of sections) {
+        if (sec.offsetTop <= scrollPos) currentId = sec.id;
+      }
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === `#${currentId}`);
+      });
+    };
+    window.addEventListener("scroll", updateActiveNav, { passive: true });
+    updateActiveNav();
+  }
+});

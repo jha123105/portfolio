@@ -10,14 +10,14 @@
     "title": "EVOTE",
     "icon": "fa-solid fa-check-to-slot",
     "description": "An electronic voting system built with Python.",
-    "tags": ["Python", "Web App"],
+    "tags": ["Python"],
     "url": "https://github.com/jha123105/EVOTE"
   },
   {
     "title": "RadioShopCCE105",
     "icon": "fa-solid fa-tower-broadcast",
     "description": "A radio equipment shop application combining web development with radio communication interests.",
-    "tags": ["Web App", "E-Commerce"],
+    "tags": ["Java", "E-Commerce"],
     "url": "https://github.com/jha123105/RadioShopCCE105"
   },
   {
